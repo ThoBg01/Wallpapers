@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3200" viewBox="0 0 1440 3200">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#050505"/><stop offset="52%" stop-color="#171717"/><stop offset="100%" stop-color="#050505"/>
+      </linearGradient>
+      <radialGradient id="r1"><stop offset="0%" stop-color="#7C3AED" stop-opacity=".95"/><stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+      <radialGradient id="r2"><stop offset="0%" stop-color="#22D3EE" stop-opacity=".82"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+      <filter id="blur"><feGaussianBlur stdDeviation="84.2"/></filter>
+      <filter id="blur2"><feGaussianBlur stdDeviation="42.7"/></filter>
+      <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="457"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs><rect width="1440" height="3200" fill="url(#bg)"/><path d="M 0.0 1249.0 Q 90.0 1249.0 180.0 1044.1 Q 270.0 1044.1 360.0 769.1 Q 450.0 769.1 540.0 632.1 Q 630.0 632.1 720.0 736.9 Q 810.0 736.9 900.0 1004.0 Q 990.0 1004.0 1080.0 1231.4 Q 1170.0 1231.4 1260.0 1247.0 Q 1350.0 1247.0 1440.0 1038.9" fill="none" stroke="#7C3AED" stroke-width="320" stroke-linecap="round" opacity=".32" filter="url(#blur)"/><path d="M 0.0 1501.0 Q 90.0 1501.0 180.0 1291.0 Q 270.0 1291.0 360.0 1017.3 Q 450.0 1017.3 540.0 887.1 Q 630.0 887.1 720.0 998.8 Q 810.0 998.8 900.0 1267.9 Q 990.0 1267.9 1080.0 1490.9 Q 1170.0 1490.9 1260.0 1498.8 Q 1350.0 1498.8 1440.0 1285.8" fill="none" stroke="#22D3EE" stroke-width="320" stroke-linecap="round" opacity=".32" filter="url(#blur)"/><path d="M 0.0 2387.5 Q 90.0 2387.5 180.0 2310.6 Q 270.0 2310.6 360.0 2053.2 Q 450.0 2053.2 540.0 1810.1 Q 630.0 1810.1 720.0 1765.4 Q 810.0 1765.4 900.0 1952.8 Q 990.0 1952.8 1080.0 2230.5 Q 1170.0 2230.5 1260.0 2388.4 Q 1350.0 2388.4 1440.0 2307.0" fill="none" stroke="#7C3AED" stroke-width="320" stroke-linecap="round" opacity=".32" filter="url(#blur)"/><path d="M 0.0 2751.6 Q 90.0 2751.6 180.0 2615.5 Q 270.0 2615.5 360.0 2340.6 Q 450.0 2340.6 540.0 2135.1 Q 630.0 2135.1 720.0 2154.3 Q 810.0 2154.3 900.0 2383.8 Q 990.0 2383.8 1080.0 2649.9 Q 1170.0 2649.9 1260.0 2751.2 Q 1350.0 2751.2 1440.0 2611.0" fill="none" stroke="#22D3EE" stroke-width="320" stroke-linecap="round" opacity=".32" filter="url(#blur)"/><rect width="1440" height="3200" filter="url(#grain)" opacity=".045" style="mix-blend-mode:soft-light"/></svg>
